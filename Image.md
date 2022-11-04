@@ -1,3 +1,3 @@
 Welcome to the Simple-Discrete-Event-Simulation wiki!
-![image](https://user-images.githubusercontent.com/42717512/199895593-688b5ba9-b161-41ac-a290-868fa1cc6b70.png)
-![image](https://user-images.githubusercontent.com/42717512/199895912-94cd9363-1326-4e3a-b3c8-3368d296f96c.png)
+![image](https://user-images.githubusercontent.com/42717512/199896008-59725382-f677-4507-ae94-3b04d810f15d.png)
+![image](https://user-images.githubusercontent.com/42717512/199896036-bf60de54-0f70-4c8f-ae15-6854dd2a0c97.png)
